@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NexCart - Premium Modular Catalog SPA</title>
+  <meta name="description" content="A premium, modular Single Page Application E-Commerce catalog built with Vanilla JS. Experience seamless navigation, global state management, and aesthetic glassmorphism.">
+  
+  <!-- Font Integrations -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- App Stylesheet -->
+  <link rel="stylesheet" href="/style.css">
+  
+  <!-- Favicon placeholder (or custom emoji favicon) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛒</text></svg>">
+</head>
+<body>
+  <!-- Global Layout Shell -->
+  <div id="navbar-root"></div>
+  
+  <div class="layout-container">
+    <!-- Dynamic SPA Mount Point -->
+    <main id="app-root"></main>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <p>&copy; 2026 NexCart Systems. Built for high performance.</p>
+      <div class="footer-links">
+        <a href="/" data-link>Catalog</a>
+        <a href="/cart" data-link>Cart</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- App Logic Entrypoint -->
+  <script type="module" src="/src/router.js"></script>
+</body>
+</html>
